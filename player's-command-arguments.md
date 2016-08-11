@@ -1,3 +1,4 @@
+```
 usage: /path/to/player -workdir /path/to/project
 
 options:
@@ -10,7 +11,7 @@ options:
     -scale [scale]             set window scale factor (default: 1.0)
     -write-debug-log           enable write debug log (default: disable)
     -disable-write-debug-log   disable write debug log
-    -console                   show console ui (default). It is Helpful but causes performace issue
+    -console                   show console ui (default). It is helpful but causes performace issue
     -disable-console           dont show console ui
     -load-framework            load precompiled framework (framework.zip)
     -disable-load-framework    dont load precompiled framework
@@ -32,3 +33,4 @@ examples:
     player -workdir /path/to/project -disable-console
 
 log file path: [[workdir]]/debug.log
+```
